@@ -1,34 +1,51 @@
-# [PACKAGE_NAME] 
+# ADLPLUG LV2 
 
-[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
-[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
-[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
+[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://radova-packs.github.io/adlplug-lv2)
+[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/radova-packs/tracker/issues)
+[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/radova-packs/tracker/discussion)
 
 **DESCRIPTION**  
 
-[PACKAGE_DESCRIPTOR]
+FM synthesizer for ADLMIDI with OPL3 chip emulation - LV2 plugin
 
 
 **OVERVIEW**
 
 | Meta              | Description       |
 |-------------------|-------------------|
-| Architecture      | [ARCH_DATA]       |   
-| Repository        | [REPO_DATA]       |
-| Upstream          | [UPST_DATA]       |   
-| License(s)        | [LICE_DATA]       |   
-| Maintainers       | [MAIN_DATA]       |   
-| Package Size      | [SIZE_DATA]       |   
-| Installed Sise    | [INST_DATA]       |   
-| Last Buid         | [LAST_DATA]       |    
-| Last Updated      | [UPDT_DATA]       |   
-| Signature Date    | [SIGN_DATA]       | 
+| Architecture      | x86_64       |   
+| Repository        | Extra       |
+| Upstream          | https://github.com/jpcima/ADLplug       |   
+| License(s)        | BSL-1.0, GPL-2.0-or-later, GPL-3.0-only, LGPL-2.1-only, LGPL-3.0-only       |   
+| Maintainers       | Al Muhdil Karim       |   
+| Package Size      | 1.8 MB       |   
+| Installed Sise    | 3.4 MB       |   
+| Last Buid         | 2025-10-04 11:11 UTC       |    
+| Last Updated      | 2025-10-07 10:52 UTC       |   
+| Signature Date    | 2025-10-04 11:18 UTC       | 
 
 **DEPENDENCIES**
 
-| Main              | Make                | Optional              | Check               | Required     | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
+| Main           | Make          | Optional | Check | Required |
+|----------------|---------------|----------|-------|----------|
+| fmt            | cmake         | None     | None  | adlplug  |
+| freetype2      | pipewire-jack |          |       |          |
+| gcc-libs       | jack2         |          |       |          |
+| glibc          | liblo         |          |       |          |
+| libx11         | libxcursor    |          |       |          |
+| libxext        | libxinerama   |          |       |          |
+| pipewire-audio | libxrandr     |          |       |          |
+| ardour         |               |          |       |          |
+| audacity       |               |          |       |          |
+| carla          |               |          |       |          |
+| ecasound       |               |          |       |          |
+| element        |               |          |       |          |
+| guitarix       |               |          |       |          |
+| jalv           |               |          |       |          |
+| muse           |               |          |       |          |
+| qtractor       |               |          |       |          |
+| reaper         |               |          |       |          |
+| rosegarden     |               |          |       |          |
 
 
 
